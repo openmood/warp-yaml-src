@@ -1,10 +1,22 @@
 name = "warp-yaml"
-main = "_worker.js"
+main = "wrapper.js"
 compatibility_date = "2024-11-06"
+compatibility_flags = []
 workers_dev = true
 keep_vars = true
+
+[observability]
+enabled = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "00ecd6868516437fb0fe27bd4d15e5ae"
-# deploy
+
+
+
+
+
+
+
+
+
